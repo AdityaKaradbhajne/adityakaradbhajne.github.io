@@ -7,53 +7,78 @@
 <meta name="description" content="Backend developer in Nagpur working with Java, Spring Boot and Node.js. Open to backend and full-stack roles, including remote.">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#f6f8f9;--ink:#14232e;--dim:#4d5f6b;--line:#cfd9df;--link:#0b6470;--card:#fff}
-@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0f1a22;--ink:#e8eef1;--dim:#a3b4bf;--line:#2b3d49;--link:#63c7d1;--card:#16242e}}
+:root{color-scheme:light dark;--bg:#eef2fb;--ink:#141a33;--dim:#4c5575;--line:#d5dcf0;--link:#3a46d4;--card:#fff;--navy:#131a3a;--mint:#5ee6b5;--sun:#ffc857}
+@media(prefers-color-scheme:dark){:root{--bg:#0c1024;--ink:#eef0fb;--dim:#aab1d0;--line:#293158;--link:#9aa5ff;--card:#161c3a;--navy:#1a2148}}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
 body{background:var(--bg);color:var(--ink);font:16px/1.65 'IBM Plex Sans',system-ui,sans-serif}
-.wrap{max-width:900px;margin:auto;padding:0 22px}
+.wrap{max-width:980px;margin:auto;padding-left:22px;padding-right:22px}
 a{color:var(--link)}
-h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.2}
-nav{display:flex;flex-wrap:wrap;gap:8px 22px;padding-top:20px;font-size:14px}
-.hero{display:flex;gap:40px;align-items:center;justify-content:space-between;padding-top:64px;padding-bottom:56px}
-h1{font-size:clamp(36px,7vw,62px);margin-bottom:16px}
-.hero p{max-width:560px;color:var(--dim);margin-bottom:22px}
-.hero img{width:170px;height:170px;border-radius:50%;object-fit:cover;flex:none}
-.btn{display:inline-block;border:1px solid var(--link);border-radius:6px;padding:9px 18px;margin:0 8px 8px 0;text-decoration:none;font-weight:600}
-.btn.main{background:var(--link);color:var(--bg)}
-section{border-top:1px solid var(--line);padding:44px 0}
-.row{display:grid;grid-template-columns:180px 1fr;gap:28px}
-h2{font-size:22px}
-h3{font-size:19px;margin-bottom:4px}
-article{margin-bottom:32px}
-article:last-child{margin-bottom:0}
-.meta{color:var(--dim);font-size:14px;margin-bottom:8px}
-ul{padding-left:18px}
-li{margin-bottom:5px}
-dt{font-weight:600}
-dd{color:var(--dim);margin-bottom:12px}
-footer{padding:24px 0 40px;color:var(--dim);font-size:14px}
-@media(max-width:650px){.row{grid-template-columns:1fr;gap:16px}.hero{flex-direction:column-reverse;align-items:flex-start;padding-top:40px}.hero img{width:120px;height:120px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.15}
+.top{position:sticky;top:0;z-index:2;background:var(--navy)}
+nav{display:flex;gap:24px;padding-top:14px;padding-bottom:14px;overflow-x:auto;white-space:nowrap}
+nav a{color:#dfe3ff;text-decoration:none;font-size:14px}
+nav a:hover{color:var(--mint)}
+.band{background:var(--navy);color:#fff}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:44px;align-items:center;padding-top:48px;padding-bottom:72px}
+.hero img{width:110px;height:110px;border-radius:50%;object-fit:cover;border:3px solid var(--mint);margin-bottom:20px}
+h1{font-size:clamp(40px,7vw,70px);margin-bottom:18px}
+.hero p{color:#c9cff0;margin-bottom:24px}
+.btn{display:inline-block;border:2px solid var(--mint);color:#fff;border-radius:40px;padding:10px 22px;margin:0 8px 8px 0;text-decoration:none;font-weight:600}
+.btn.main{background:var(--mint);color:#0c1024}
+.btn:hover{transform:translateY(-2px)}
+pre{background:#090d22;border:1px solid #333c70;border-radius:14px;padding:22px;font:13px/1.9 ui-monospace,monospace;color:#dfe3ff;overflow-x:auto;box-shadow:10px 10px 0 var(--link)}
+pre b{color:var(--mint)}pre i{color:var(--sun);font-style:normal}
+section{padding-top:56px}
+h2{font-size:30px;margin-bottom:24px}
+h2:after{content:"";display:block;width:48px;height:5px;border-radius:3px;background:var(--link);margin-top:10px}
+h3{font-size:20px;margin-bottom:6px}
+article,dl,#contact>div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;margin-bottom:18px}
+#projects article{border-top:5px solid var(--link)}
+#projects article:nth-child(2){border-top-color:#12a67c}
+#projects article:nth-child(3){border-top-color:#e09a12}
+#experience>div{border-left:3px solid var(--link);padding-left:22px}
+#experience article{position:relative}
+#experience article:before{content:"";position:absolute;left:-31px;top:28px;width:14px;height:14px;border-radius:50%;background:var(--mint);border:3px solid var(--link)}
+.meta{color:var(--dim);font-size:14px;margin-bottom:10px}
+ul{padding-left:18px;margin-top:8px}li{margin-bottom:5px}li::marker{color:var(--link)}
+dt{font-weight:600;margin-bottom:6px}
+dd{color:var(--dim);margin-bottom:16px}
+.chip{display:inline-block;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:20px;padding:3px 12px;margin:0 6px 6px 0;font-size:14px}
+footer{padding-top:28px;padding-bottom:40px;color:var(--dim);font-size:14px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+@media(max-width:740px){.hero{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
 </style>
 </head>
 <body>
-<nav class="wrap" aria-label="Sections">
+<div class="top"><nav class="wrap" aria-label="Sections">
 <a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#certs">Certifications</a><a href="#contact">Contact</a>
-</nav>
-<main class="wrap">
-<div class="hero">
+</nav></div>
+<main>
+<div class="band"><div class="hero wrap">
+
 <div>
+<img src="profile.jpg" alt="Aditya Karadbhajne">
 <h1>Aditya Karadbhajne</h1>
 <p>Backend developer and 2026 Computer Science graduate. I build REST APIs with Java, Spring Boot and Node.js, with JWT authentication and role-based access. Based in Nagpur, open to backend and full-stack roles, including remote.</p>
 <a class="btn main" href="#projects">See my projects</a>
 <a class="btn" href="mailto:adikaradbhajne15@gmail.com">Email me</a>
 </div>
-<img src="profile.jpg" alt="Aditya Karadbhajne">
-</div>
+<pre aria-label="Profile summary"><b>GET</b> /api/developer/aditya
+<b>200 OK</b>
+{
+  "role": <i>"Backend Developer"</i>,
+  "stack": [<i>"Java"</i>, <i>"Spring Boot"</i>, <i>"Node.js"</i>],
+  "internships": <i>3</i>,
+  "published": <i>"IJIRT, 2026"</i>,
+  "location": <i>"Nagpur"</i>,
+  "openToRemote": <i>true</i>
+}</pre>
+</div></div>
+<div class="wrap">
 
-<section id="projects" class="row">
+<section id="projects">
 <h2>Projects</h2>
 <div>
 <article>
@@ -87,7 +112,7 @@ footer{padding:24px 0 40px;color:var(--dim);font-size:14px}
 </div>
 </section>
 
-<section id="experience" class="row">
+<section id="experience">
 <h2>Experience</h2>
 <div>
 <article><h3>Software Development Intern</h3><p class="meta">IT Daksh, Nagpur. 15 Jun to 15 Dec 2025</p><p>Six months in the software development department, working on a Bank Management System and a Food Ordering Platform.</p></article>
@@ -96,21 +121,21 @@ footer{padding:24px 0 40px;color:var(--dim);font-size:14px}
 </div>
 </section>
 
-<section id="skills" class="row">
+<section id="skills">
 <h2>Skills</h2>
 <dl>
-<dt>Languages</dt><dd>Java, Python, JavaScript, SQL</dd>
-<dt>Backend</dt><dd>Spring Boot, Spring MVC, Spring Security, Node.js, FastAPI, microservices, REST API design and integration</dd>
-<dt>Security</dt><dd>JWT authentication, authorization, role-based access control</dd>
-<dt>Databases</dt><dd>MySQL, PostgreSQL, MongoDB Atlas, relational database design</dd>
-<dt>Frontend</dt><dd>HTML5, CSS3, JavaScript</dd>
-<dt>DevOps and cloud</dt><dd>Git, GitHub Actions, Docker, Kubernetes, Maven, load testing, AWS, Google Cloud</dd>
-<dt>Data and ML</dt><dd>Multivariate linear regression, sentiment analysis (API integration), Power BI, Excel</dd>
-<dt>Concepts</dt><dd>OOP, MVC, data structures and algorithms, Agile and Scrum</dd>
+<dt>Languages</dt><dd><span class="chip">Java</span><span class="chip">Python</span><span class="chip">JavaScript</span><span class="chip">SQL</span></dd>
+<dt>Backend</dt><dd><span class="chip">Spring Boot</span><span class="chip">Spring MVC</span><span class="chip">Spring Security</span><span class="chip">Node.js</span><span class="chip">FastAPI</span><span class="chip">microservices</span><span class="chip">REST API design and integration</span></dd>
+<dt>Security</dt><dd><span class="chip">JWT authentication</span><span class="chip">authorization</span><span class="chip">role-based access control</span></dd>
+<dt>Databases</dt><dd><span class="chip">MySQL</span><span class="chip">PostgreSQL</span><span class="chip">MongoDB Atlas</span><span class="chip">relational database design</span></dd>
+<dt>Frontend</dt><dd><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span></dd>
+<dt>DevOps and cloud</dt><dd><span class="chip">Git</span><span class="chip">GitHub Actions</span><span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">Maven</span><span class="chip">load testing</span><span class="chip">AWS</span><span class="chip">Google Cloud</span></dd>
+<dt>Data and ML</dt><dd><span class="chip">Multivariate linear regression</span><span class="chip">sentiment analysis (API integration)</span><span class="chip">Power BI</span><span class="chip">Excel</span></dd>
+<dt>Concepts</dt><dd><span class="chip">OOP</span><span class="chip">MVC</span><span class="chip">data structures and algorithms</span><span class="chip">Agile and Scrum</span></dd>
 </dl>
 </section>
 
-<section id="education" class="row">
+<section id="education">
 <h2>Education and research</h2>
 <div>
 <article><h3>B.Tech, Computer Science Engineering</h3><p class="meta">GH Raisoni University, Amravati. 2022 to 2026</p></article>
@@ -118,7 +143,7 @@ footer{padding:24px 0 40px;color:var(--dim);font-size:14px}
 </div>
 </section>
 
-<section id="certs" class="row">
+<section id="certs">
 <h2>Certifications and training</h2>
 <dl>
 <dt>Cloud and DevOps</dt><dd>AWS Cloud Practitioner Essentials, AWS (Aug 2026). Fundamentals of Docker and Kubernetes, Scaler (Jul 2026). Trust and Security with Google Cloud, Simplilearn (Jul 2026).</dd>
@@ -130,7 +155,7 @@ footer{padding:24px 0 40px;color:var(--dim);font-size:14px}
 </dl>
 </section>
 
-<section id="contact" class="row">
+<section id="contact">
 <h2>Contact</h2>
 <div>
 <p>Hiring for a backend or full-stack role? Get in touch.</p>
@@ -139,6 +164,7 @@ footer{padding:24px 0 40px;color:var(--dim);font-size:14px}
 <a href="https://www.linkedin.com/in/aditya-karadbhajne-34584b338" target="_blank" rel="noopener">LinkedIn</a></p>
 </div>
 </section>
+</div>
 </main>
 <footer class="wrap">© 2026 Aditya Karadbhajne, Nagpur, Maharashtra</footer>
 </body>
